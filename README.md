@@ -26,12 +26,12 @@ Total: **94,654** lines of code across **679** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **4.8 / 10**
+Overall score: **4.7 / 10**
 
 Lowest-scoring checks:
 
+- **Code-Review** (3/10) — Found 3/8 approved changesets -- score normalized to 3
 - **Packaging** (-1/10) — packaging workflow not detected
-- **Code-Review** (3/10) — Found 1/3 approved changesets -- score normalized to 3
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
 ## Source
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 0 | 8 | 1 | 5 | 3 | 22 |
-| last60d | 2026-10-02 | 0 | 12 | 2 | 16 | 6 | 36 |
-| 90d | 2026-09-02 | 0 | 31 | 3 | 33 | 7 | 83 |
-| last180d | 2026-06-04 | 0 | 62 | 6 | 56 | 12 | 168 |
-| 360d | 2025-12-06 | 0 | 94 | 7 | 103 | 18 | 233 |
-| last720d | 2024-12-11 | 2 | 159 | 11 | 198 | 30 | 478 |
+| 30d | 2026-11-02 | 0 | 8 | 1 | 5 | 3 | 22 |
+| last60d | 2026-10-03 | 0 | 12 | 2 | 15 | 6 | 36 |
+| 90d | 2026-09-03 | 0 | 31 | 3 | 33 | 7 | 83 |
+| last180d | 2026-06-05 | 0 | 62 | 6 | 56 | 12 | 168 |
+| 360d | 2025-12-07 | 0 | 94 | 7 | 103 | 18 | 233 |
+| last720d | 2024-12-12 | 2 | 159 | 11 | 198 | 30 | 478 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for fcitx5 lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T18:59:10Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T22:18:35Z._

@@ -26,12 +26,12 @@ x install fcitx5
 
 ## OpenSSF Scorecard 评分
 
-总评分: **4.8 / 10**
+总评分: **4.7 / 10**
 
 评分最低的几项:
 
+- **Code-Review** (3/10) — Found 3/8 approved changesets -- score normalized to 3
 - **Packaging** (-1/10) — packaging workflow not detected
-- **Code-Review** (3/10) — Found 1/3 approved changesets -- score normalized to 3
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
 ## 源代码
@@ -57,12 +57,12 @@ x install fcitx5
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 0 | 8 | 1 | 5 | 3 | 22 |
-| last60d | 2026-10-02 | 0 | 12 | 2 | 16 | 6 | 36 |
-| 90d | 2026-09-02 | 0 | 31 | 3 | 33 | 7 | 83 |
-| last180d | 2026-06-04 | 0 | 62 | 6 | 56 | 12 | 168 |
-| 360d | 2025-12-06 | 0 | 94 | 7 | 103 | 18 | 233 |
-| last720d | 2024-12-11 | 2 | 159 | 11 | 198 | 30 | 478 |
+| 30d | 2026-11-02 | 0 | 8 | 1 | 5 | 3 | 22 |
+| last60d | 2026-10-03 | 0 | 12 | 2 | 15 | 6 | 36 |
+| 90d | 2026-09-03 | 0 | 31 | 3 | 33 | 7 | 83 |
+| last180d | 2026-06-05 | 0 | 62 | 6 | 56 | 12 | 168 |
+| 360d | 2025-12-07 | 0 | 94 | 7 | 103 | 18 | 233 |
+| last720d | 2024-12-12 | 2 | 159 | 11 | 198 | 30 | 478 |
 
 ## 改进这些数据
 
@@ -73,4 +73,4 @@ fcitx5 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261201.yml` · 2026-12-01T18:59:11Z._
+_数据快照: `data/card/261202.yml` · 2026-12-02T22:18:36Z._
