@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 2,665 · **Forks**: 202 · **Open issues**: 961 · **Contributors**: 79
+- **Stars**: 2,664 · **Forks**: 202 · **Open issues**: 961 · **Contributors**: 79
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 0 | 4 | 1 | 2 | 5 | 9 |
-| last60d | 2026-10-17 | 0 | 9 | 2 | 8 | 9 | 29 |
-| 90d | 2026-09-17 | 0 | 21 | 3 | 22 | 10 | 61 |
-| last180d | 2026-06-19 | 0 | 58 | 6 | 52 | 15 | 155 |
-| 360d | 2025-12-21 | 0 | 89 | 7 | 99 | 21 | 220 |
-| last720d | 2024-12-26 | 2 | 157 | 11 | 193 | 32 | 465 |
+| 30d | 2026-11-17 | 0 | 4 | 1 | 2 | 5 | 9 |
+| last60d | 2026-10-18 | 0 | 9 | 2 | 8 | 9 | 29 |
+| 90d | 2026-09-18 | 0 | 20 | 2 | 21 | 10 | 61 |
+| last180d | 2026-06-20 | 0 | 58 | 6 | 52 | 15 | 155 |
+| 360d | 2025-12-22 | 0 | 89 | 7 | 99 | 21 | 220 |
+| last720d | 2024-12-27 | 2 | 157 | 11 | 193 | 32 | 463 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for fcitx5 lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T15:49:22Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T10:15:09Z._
