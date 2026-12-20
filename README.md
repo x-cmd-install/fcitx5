@@ -14,11 +14,11 @@ x install fcitx5
 
 ## Code insight
 
-Total: **94,654** lines of code across **679** files in the top 5 languages.
+Total: **94,677** lines of code across **679** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Cpp | 51,478 | 2,583 | 6,305 | 292 |
+| Cpp | 51,501 | 2,583 | 6,305 | 292 |
 | CHeader | 31,983 | 5,537 | 4,509 | 295 |
 | Svg | 3,098 | 8 | 8 | 9 |
 | CMake | 2,196 | 124 | 409 | 76 |
@@ -43,26 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `5.1.12` (2025-01-23)
-- **Last commit**: 2026-12-01
+- **Last commit**: 2026-12-19
 
 ## Popularity
 
-- **Stars**: 2,666 · **Forks**: 202 · **Open issues**: 962 · **Contributors**: 79
+- **Stars**: 2,666 · **Forks**: 204 · **Open issues**: 962 · **Contributors**: 80
 
 ## Totals (cumulative)
 
-- **Releases**: 4 · **Merged PRs**: 330 · **Open PRs**: 13 · **Closed issues**: 896 · **Open issues**: 66 · **Commits**: 2472
+- **Releases**: 4 · **Merged PRs**: 331 · **Open PRs**: 15 · **Closed issues**: 896 · **Open issues**: 66 · **Commits**: 2473
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 0 | 4 | 1 | 2 | 6 | 9 |
-| last60d | 2026-10-19 | 0 | 9 | 2 | 8 | 10 | 29 |
-| 90d | 2026-09-19 | 0 | 20 | 2 | 20 | 11 | 61 |
-| last180d | 2026-06-21 | 0 | 58 | 6 | 51 | 16 | 155 |
-| 360d | 2025-12-23 | 0 | 89 | 7 | 99 | 22 | 220 |
-| last720d | 2024-12-28 | 2 | 157 | 11 | 192 | 33 | 463 |
+| 30d | 2026-11-20 | 0 | 5 | 3 | 2 | 6 | 6 |
+| last60d | 2026-10-21 | 0 | 10 | 4 | 7 | 10 | 28 |
+| 90d | 2026-09-21 | 0 | 18 | 4 | 20 | 10 | 41 |
+| last180d | 2026-06-23 | 0 | 59 | 8 | 50 | 16 | 152 |
+| 360d | 2025-12-25 | 0 | 87 | 9 | 99 | 22 | 221 |
+| last720d | 2024-12-30 | 2 | 158 | 13 | 191 | 33 | 457 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for fcitx5 lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T05:52:17Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T05:34:29Z._
