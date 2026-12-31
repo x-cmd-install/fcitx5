@@ -14,14 +14,14 @@ x install fcitx5
 
 ## Code insight
 
-Total: **96,563** lines of code across **681** files in the top 5 languages.
+Total: **97,413** lines of code across **681** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Cpp | 52,645 | 2,645 | 6,484 | 292 |
-| CHeader | 32,713 | 5,636 | 4,588 | 297 |
+| Cpp | 53,400 | 2,678 | 6,556 | 292 |
+| CHeader | 32,742 | 5,712 | 4,597 | 297 |
 | Svg | 3,098 | 8 | 8 | 9 |
-| CMake | 2,215 | 124 | 410 | 76 |
+| CMake | 2,214 | 124 | 410 | 76 |
 | Xml | 1,994 | 10 | 285 | 7 |
 
 ## OpenSSF Scorecard
@@ -43,26 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `5.1.12` (2025-01-23)
-- **Last commit**: 2026-12-29
+- **Last commit**: 2026-12-31
 
 ## Popularity
 
-- **Stars**: 2,679 · **Forks**: 211 · **Open issues**: 966 · **Contributors**: 80
+- **Stars**: 2,679 · **Forks**: 211 · **Open issues**: 967 · **Contributors**: 80
 
 ## Totals (cumulative)
 
-- **Releases**: 4 · **Merged PRs**: 335 · **Open PRs**: 17 · **Closed issues**: 899 · **Open issues**: 67 · **Commits**: 2488
+- **Releases**: 4 · **Merged PRs**: 338 · **Open PRs**: 18 · **Closed issues**: 901 · **Open issues**: 66 · **Commits**: 2501
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 5 | 4 | 3 | 5 | 16 |
-| last60d | 2026-10-31 | 0 | 13 | 5 | 8 | 8 | 38 |
-| 90d | 2026-10-01 | 0 | 17 | 6 | 19 | 11 | 52 |
-| last180d | 2026-07-03 | 0 | 62 | 10 | 49 | 17 | 167 |
-| 360d | 2026-01-04 | 0 | 89 | 11 | 97 | 23 | 232 |
-| last720d | 2025-01-09 | 2 | 161 | 15 | 192 | 34 | 469 |
+| 30d | 2026-12-01 | 0 | 8 | 5 | 5 | 4 | 29 |
+| last60d | 2026-11-01 | 0 | 16 | 6 | 10 | 7 | 51 |
+| 90d | 2026-10-02 | 0 | 20 | 7 | 21 | 10 | 65 |
+| last180d | 2026-07-04 | 0 | 65 | 11 | 51 | 15 | 180 |
+| 360d | 2026-01-05 | 0 | 92 | 12 | 98 | 22 | 245 |
+| last720d | 2025-01-10 | 2 | 164 | 16 | 194 | 33 | 482 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for fcitx5 lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T07:07:56Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:11:26Z._
